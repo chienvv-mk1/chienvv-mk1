@@ -81,7 +81,7 @@ Version control and application deployment.
 
 ### Blockchain & Web3
 
-- Blockchain technologies
+- Blockchain technologiesfGitHub activity
 - Decentralized applications
 - Web3 ecosystems
 - Blockchain integration
@@ -89,14 +89,6 @@ Version control and application deployment.
 </td>
 </tr>
 </table>
-
-## GitHub activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=chienvv-mk1&theme=github-dark&hide_border=true&radius=8&area=true" alt="GitHub Activity Graph" />
-
-</div>
 
 > Most of my professional work is hosted in private repositories,
 > so my public GitHub profile reflects only a portion of my
