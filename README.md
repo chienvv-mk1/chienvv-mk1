@@ -1,34 +1,105 @@
 
-# Hi, I'm Chien Vu.
+<div align="center">
 
-**Full-stack Developer · AI & LLMs · Blockchain**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a5f&height=200&section=header&text=Chien%20Vu&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-stack%20Software%20Developer&descSize=16&descAlignY=60" />
 
-I'm a software developer with 4 years of experience building web applications and exploring emerging technologies.
+**Full-stack Development · Artificial Intelligence · Blockchain**
 
-I focus on writing clean, maintainable code and building practical software solutions.
+![Experience](https://img.shields.io/badge/Experience-4%20Years-334155?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-Software%20Engineering-334155?style=flat-square)
+![Location](https://img.shields.io/badge/Based%20in-Vietnam-334155?style=flat-square)
 
-## Technical Stack
+</div>
 
-**Languages & Frontend**
+## About me
 
-[![Skills](https://skillicons.dev/icons?i=js,html,css,react,php,py)](https://skillicons.dev)
+I'm a full-stack software developer with 4 years of experience
+building web applications, backend services, and user interfaces.
 
-**Backend & Infrastructure**
+I enjoy solving technical problems, building practical software,
+and exploring technologies beyond traditional web development,
+particularly AI, LLMs, and blockchain.
 
-[![Skills](https://skillicons.dev/icons?i=nodejs,laravel,docker,git,linux)](https://skillicons.dev)
+## Technical expertise
 
-## Areas of Interest
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Full-stack Engineering
-- Artificial Intelligence & Large Language Models
-- Blockchain & Decentralized Applications
+### Frontend Development
 
-## Projects & Contributions
+Responsive interfaces and web applications.
 
-Most of my professional work is hosted in private repositories. My public profile represents only a small part of my development experience.
+<img src="https://skillicons.dev/icons?i=js,react,html,css" />
 
----
+</td>
+<td width="50%" valign="top">
 
-<p align="center">
-  <i>Build with purpose. Learn continuously.</i>
-</p>
+### Backend Development
+
+APIs, application logic, and backend services.
+
+<img src="https://skillicons.dev/icons?i=nodejs,php,laravel,python" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Development & Infrastructure
+
+Version control and application deployment.
+
+<img src="https://skillicons.dev/icons?i=git,docker,linux" />
+
+</td>
+<td width="50%" valign="top">
+
+### Development Environment
+
+<img src="https://skillicons.dev/icons?i=vscode,github,bash" />
+
+</td>
+</tr>
+</table>
+
+## Beyond web development
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### AI & Large Language Models
+
+- AI-powered applications
+- LLM integration
+- Intelligent workflows
+- Software automation
+
+</td>
+<td width="50%" valign="top">
+
+### Blockchain & Web3
+
+- Blockchain technologies
+- Decentralized applications
+- Web3 ecosystems
+- Blockchain integration
+
+</td>
+</tr>
+</table>
+
+## GitHub activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=chienvv-mk1&theme=github-dark&hide_border=true&radius=8&area=true" alt="GitHub Activity Graph" />
+
+</div>
+
+> Most of my professional work is hosted in private repositories,
+> so my public GitHub profile reflects only a portion of my
+> development experience.
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a5f&height=100&section=footer" />
